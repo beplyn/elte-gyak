@@ -33,6 +33,12 @@ int *getNumber(PhoneBook *pb, char *name)
   return NULL;
 }
 
+void initPhoneBook(PhoneBook *pb)
+{
+  pb->size = 0;
+  pb->capacity = 1;
+  pb->entries = malloc(pb->capacity * sizeof(Entry));
+}
 void setContact(PhoneBook *pb, char *name, int number)
 {
   int *num = getNumber(pb, name);
@@ -70,6 +76,7 @@ void PrintPhoneBook(PhoneBook *pb)
 int main(void)
 {
   PhoneBook pb;
+  initPhoneBook(&pb);
 
   setContact(&pb, "Bela", 123);
   setContact(&pb, "Geza", 321);
