@@ -1,0 +1,8 @@
+101;systemd;S
+102;sshd;S
+103;cron;S
+106;librewolf;S
+107;wayland;S
+108;niri;S
+109;waybar;S
+110;nix-daemon;S

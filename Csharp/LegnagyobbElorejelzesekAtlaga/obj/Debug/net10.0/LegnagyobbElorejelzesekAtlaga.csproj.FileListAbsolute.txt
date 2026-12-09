@@ -1,0 +1,15 @@
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.GeneratedMSBuildEditorConfig.editorconfig
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.AssemblyInfoInputs.cache
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.AssemblyInfo.cs
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.csproj.CoreCompileInputs.cache
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.sourcelink.json
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/bin/Debug/net10.0/LegnagyobbElorejelzesekAtlaga
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/bin/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.deps.json
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/bin/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.runtimeconfig.json
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/bin/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.dll
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/bin/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.pdb
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.dll
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/refint/LegnagyobbElorejelzesekAtlaga.dll
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.pdb
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/LegnagyobbElorejelzesekAtlaga.genruntimeconfig.cache
+/home/beplyn/Projects/elte-gyak/Csharp/LegnagyobbElorejelzesekAtlaga/obj/Debug/net10.0/ref/LegnagyobbElorejelzesekAtlaga.dll

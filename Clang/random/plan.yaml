@@ -1,0 +1,14 @@
+Types:
+  City:
+    zipcode: Int
+    roads: Vector<Road>
+  Road:
+    id: Int
+    connections: Vector<Connection> 
+  Connection:
+    city1_zip: Int
+    city2_zip: Int
+    distance: Int
+
+Variables: 
+  Cities: Vector<City>
